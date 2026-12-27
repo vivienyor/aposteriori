@@ -14,4 +14,5 @@ Toutes les histoires déjà suivies jusqu’au bout, classées par année, par l
 
 ## Dossiers
 
+- [[dossiers/diversify-eu-2026|DiversifyEU - quand le marché unique apprend à filtrer]] - `FR` · Suite en cours
 - [[dossiers/autonomie-strategique-2026|La facture de l’autonomie stratégique]] - `FR` · Promesse vérifiée

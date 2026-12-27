@@ -11,6 +11,7 @@ Des enquêtes sur ces histoires où le plus intéressant commence quand tout le 
 
 ## Dernière séance
 
+- [[dossiers/diversify-eu-2026|DiversifyEU - quand le marché unique apprend à filtrer]] - `FR` · Au générique : 12/2026 · Lumière rallumée : 12/2026
 - [[dossiers/autonomie-strategique-2026|La facture de l’autonomie stratégique]] - `FR` · Au générique : 11/1959 · Lumière rallumée : 12/2026
 
 ---
