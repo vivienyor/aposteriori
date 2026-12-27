@@ -22,4 +22,4 @@ Le site parle français, mais chaque dossier garde la langue de ses pièces : **
 - Registres : [ORCID 0009-0009-7030-8151](https://orcid.org/0009-0009-7030-8151) · [Zenodo (CERN)](https://zenodo.org/communities/vivien-yor-analytics/) · [Wikidata Q142183755](https://www.wikidata.org/wiki/Q142183755)
 - Textes et prose : [Strategic Review](https://vivienyor.blogspot.com/) · [Geopolitika.ru](https://www.geopolitika.ru/person/viven-yor) · [Diplomat.ru](https://diplomatru.ru/author/vylettre/) · [Prose intellectuelle](https://vivienyor.github.io/vivien-books/)
 
-Une affaire oubliée mérite qu’on y revienne ? Écrivez-moi : **[email]**
+Une affaire oubliée mérite qu’on y revienne ? Écrivez-moi : [vyrealm@gmail.com](mailto:vyrealm@gmail.com)
