@@ -14,4 +14,4 @@ Toutes les histoires déjà suivies jusqu’au bout, classées par année, par l
 
 ## Dossiers
 
-- [[dossiers/modele-dossier|Titre du premier dossier]] - `FR` · Affaire close
+- [[dossiers/autonomie-strategique-2026|La facture de l’autonomie stratégique]] - `FR` · Promesse vérifiée

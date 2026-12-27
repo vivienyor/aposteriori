@@ -11,7 +11,7 @@ Des enquêtes sur ces histoires où le plus intéressant commence quand tout le 
 
 ## Dernière séance
 
-- [[dossiers/modele-dossier|Titre du premier dossier]] - `FR` · Au générique : mois/année · Lumière rallumée : mois/année
+- [[dossiers/autonomie-strategique-2026|La facture de l’autonomie stratégique]] - `FR` · Au générique : 11/1959 · Lumière rallumée : 12/2026
 
 ---
 
