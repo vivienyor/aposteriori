@@ -26,6 +26,7 @@ jobs:
         with:
           node-version: 22
       - run: npm install
+      - run: node scripts/sync-dossiers.mjs
       - run: npx quartz build
       - uses: actions/upload-pages-artifact@v3
         with:
