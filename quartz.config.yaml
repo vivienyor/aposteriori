@@ -1,0 +1,20 @@
+extends: default
+configuration:
+  pageTitle: "A posteriori"
+  locale: fr-FR
+  baseUrl: vivienyor.github.io/aposteriori
+plugins:
+  - source: "@quartz-community/footer"
+    options:
+      links:
+        Palimpsest: "https://vivienyor.github.io/palimpsest/"
+        VSCI Research: "https://vivienyor.github.io/vsci-research/"
+        Zenodo: "https://zenodo.org/communities/vivien-yor-analytics/"
+        ORCID: "https://orcid.org/0009-0009-7030-8151"
+  - source: "@quartz-community/note-properties"
+    options:
+      includedProperties:
+        - lang
+        - au_generique
+        - lumiere_rallumee
+        - tags
