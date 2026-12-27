@@ -4,3 +4,6 @@
 
 footer p { font-size: 0; }
 footer p::before { content: "© 2026 Vivien Yor · CC BY 4.0"; font-size: 0.9rem; }
+
+footer ul li:nth-child(1), footer ul li:nth-child(2) { display: none; }
+.page-listing { display: none; }
