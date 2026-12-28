@@ -1,5 +1,5 @@
 ---
-title: Литография 130 нм — между прототипом и серией
+title: Литография 130 нм - между прототипом и серией
 date: 2026-12-28
 lang: ru
 au_generique: 2024-09
@@ -8,7 +8,6 @@ tags:
   - lang/ru
   - statut/verifiee
 ---
-
 
 `RU` · Au générique : 09/2024 · Lumière rallumée : 09/2026 · Statut : Promesse vérifiée
 _Note en français : annoncée pour fin 2026, la maîtrise russe de la lithographie à 130 nm s’est traduite en septembre par un prototype conçu avec la Biélorussie autour d’un laser KrF à 248 nm, loin encore des volumes industriels._

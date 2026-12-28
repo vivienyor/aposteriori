@@ -1,6 +1,5 @@
-
 ---
-title: Golden Dome — when launch scale stops buying the code
+title: Golden Dome - when launch scale stops buying the code
 date: 2026-12-28
 lang: en
 au_generique: 2025-05

@@ -11,8 +11,8 @@ Les dossiers une fois la lumière rallumée. Au-delà de 12 dossiers récents su
 
 ## Index complet
 
-- [[apres-le-generique/litografia-130nm-2026|Литография 130 нм — между прототипом и серией]] — `RU` · 2026-12-28
+- [[apres-le-generique/golden-dome-software-2026|Golden Dome - when launch scale stops buying the code]] — `EN` · 2026-12-28
+- [[apres-le-generique/litografia-130nm-2026|Литография 130 нм - между прототипом и серией]] — `RU` · 2026-12-28
+- [[apres-le-generique/rigi-litio-cobre-2026|RIGI en los Andes - del anuncio minero a la obra]] — `ES` · 2026-12-28
 - [[apres-le-generique/autonomie-strategique-2026|La facture de l’autonomie stratégique]] — `FR` · 2026-12-27
 - [[apres-le-generique/diversify-eu-2026|DiversifyEU - quand le marché unique apprend à filtrer]] — `FR` · 2026-12-27
-- [[apres-le-generique/golden-dome-software-2026|golden-dome-software-2026]] — `FR` · 1970-01-01
-- [[apres-le-generique/rigi-litio-cobre-2026|rigi-litio-cobre-2026]] — `FR` · 1970-01-01

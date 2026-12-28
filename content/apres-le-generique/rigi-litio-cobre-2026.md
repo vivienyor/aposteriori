@@ -1,6 +1,5 @@
-
 ---
-title: RIGI en los Andes — del anuncio minero a la obra
+title: RIGI en los Andes - del anuncio minero a la obra
 date: 2026-12-28
 lang: es
 au_generique: 2024-07
