@@ -6,8 +6,8 @@ description: Les dossiers une fois la lumière rallumée.
 
 Les dossiers une fois la lumière rallumée. Au-delà de 12 dossiers récents sur la page d’accueil, les suites rejoignent cet index.
 
-**Langue :** [Tout](archives) · [FR](tags/lang/fr) · [EN](tags/lang/en) · [RU](tags/lang/ru) · [ES](tags/lang/es)
-**Statut :** [Affaire close](tags/statut/close) · [Suite en cours](tags/statut/en-cours) · [Promesse vérifiée](tags/statut/verifiee)
+**Langue :** [Tout](/aposteriori/archives) · [FR](/aposteriori/tags/lang/fr) · [EN](/aposteriori/tags/lang/en) · [RU](/aposteriori/tags/lang/ru) · [ES](/aposteriori/tags/lang/es)
+**Statut :** [Affaire close](/aposteriori/tags/statut/close) · [Suite en cours](/aposteriori/tags/statut/en-cours) · [Promesse vérifiée](/aposteriori/tags/statut/verifiee)
 
 ## Index complet
 
