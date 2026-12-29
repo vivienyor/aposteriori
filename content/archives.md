@@ -16,3 +16,4 @@ Les dossiers une fois la lumière rallumée. Au-delà de 12 dossiers récents su
 - [[apres-le-generique/rigi-litio-cobre-2026|RIGI en los Andes - del anuncio minero a la obra]] - `ES` · 2026-12-28
 - [[apres-le-generique/autonomie-strategique-2026|La facture de l’autonomie stratégique]] - `FR` · 2026-12-27
 - [[apres-le-generique/diversify-eu-2026|DiversifyEU - quand le marché unique apprend à filtrer]] - `FR` · 2026-12-27
+- [[apres-le-generique/obama-oslo-just-war-2009-en|A Just War in Oslo — the 2009 Nobel Peace Prize given on credit]] - `EN` · 1970-01-01

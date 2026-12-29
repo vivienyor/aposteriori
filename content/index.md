@@ -18,6 +18,7 @@ Des enquêtes sur ces histoires où le plus intéressant commence quand tout le 
 - [[apres-le-generique/rigi-litio-cobre-2026|RIGI en los Andes - del anuncio minero a la obra]] - `ES` · Au générique : 2024-07 · Lumière rallumée : 2026-10
 - [[apres-le-generique/autonomie-strategique-2026|La facture de l’autonomie stratégique]] - `FR` · Au générique : 1959-11 · Lumière rallumée : 2026-12
 - [[apres-le-generique/diversify-eu-2026|DiversifyEU - quand le marché unique apprend à filtrer]] - `FR` · Au générique : 2026-12 · Lumière rallumée : 2026-12
+- [[apres-le-generique/obama-oslo-just-war-2009-en|A Just War in Oslo — the 2009 Nobel Peace Prize given on credit]] - `EN` · Au générique : 2009-12 · Lumière rallumée : 2026-12
 
 ---
 
