@@ -13,6 +13,7 @@ Les dossiers une fois la lumière rallumée. Au-delà de 12 dossiers récents su
 
 - [[apres-le-generique/jupiterian-presidency-2017-2027-fr|La présidence jupitérienne — dessein vertical et impasse parlementaire]] - `FR` · 2026-12-30
 - [[apres-le-generique/macron-decade-2017-2027-fr|Dix ans après le centre — le bilan des deux quinquennats d'Emmanuel Macron]] - `FR` · 2026-12-30
+- [[apres-le-generique/three-temperaments-johnson-macron-erdogan-en|Three Political Temperaments — Johnson, Macron, and Erdoğan]] - `EN` · 2026-12-30
 - [[apres-le-generique/golden-dome-software-2026|Golden Dome - when launch scale stops buying the code]] - `EN` · 2026-12-28
 - [[apres-le-generique/litografia-130nm-2026|Литография 130 нм - между прототипом и серией]] - `RU` · 2026-12-28
 - [[apres-le-generique/rigi-litio-cobre-2026|RIGI en los Andes - del anuncio minero a la obra]] - `ES` · 2026-12-28
