@@ -11,6 +11,8 @@ Les dossiers une fois la lumière rallumée. Au-delà de 12 dossiers récents su
 
 ## Index complet
 
+- [[apres-le-generique/conviction-vs-distance-thatcher-elizabeth-en|Conviction vs. Distance — Margaret Thatcher and Elizabeth II]] - `EN` · 2026-12-30
+- [[apres-le-generique/elizabeth-ii-fifteen-pms-en|Elizabeth II and Fifteen Prime Ministers — Authority Without a Term]] - `EN` · 2026-12-30
 - [[apres-le-generique/jupiterian-presidency-2017-2027-fr|La présidence jupitérienne — dessein vertical et impasse parlementaire]] - `FR` · 2026-12-30
 - [[apres-le-generique/macron-decade-2017-2027-fr|Dix ans après le centre — le bilan des deux quinquennats d'Emmanuel Macron]] - `FR` · 2026-12-30
 - [[apres-le-generique/three-temperaments-johnson-macron-erdogan-en|Three Political Temperaments — Johnson, Macron, and Erdoğan]] - `EN` · 2026-12-30

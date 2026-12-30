@@ -3,6 +3,8 @@ title: Après le générique
 date: 2026-12-28
 ---
 
+- [[apres-le-generique/conviction-vs-distance-thatcher-elizabeth-en|Conviction vs. Distance — Margaret Thatcher and Elizabeth II]] - `EN` · Au générique : 1990-11 · Lumière rallumée : 2026-12
+- [[apres-le-generique/elizabeth-ii-fifteen-pms-en|Elizabeth II and Fifteen Prime Ministers — Authority Without a Term]] - `EN` · Au générique : 2022-09 · Lumière rallumée : 2026-12
 - [[apres-le-generique/jupiterian-presidency-2017-2027-fr|La présidence jupitérienne — dessein vertical et impasse parlementaire]] - `FR` · Au générique : 2017-05 · Lumière rallumée : 2026-12
 - [[apres-le-generique/macron-decade-2017-2027-fr|Dix ans après le centre — le bilan des deux quinquennats d'Emmanuel Macron]] - `FR` · Au générique : 2017-05 · Lumière rallumée : 2026-12
 - [[apres-le-generique/three-temperaments-johnson-macron-erdogan-en|Three Political Temperaments — Johnson, Macron, and Erdoğan]] - `EN` · Au générique : 2019-12 · Lumière rallumée : 2026-12
